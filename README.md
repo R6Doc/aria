@@ -13,6 +13,8 @@ aria                       # interactive session
 aria "explain this repo"   # start with a first message
 ```
 
+**Built with:** TypeScript · Node.js · React/Ink · OpenAI-compatible API · MCP (stdio + HTTP, OAuth/PKCE) · llama.cpp
+
 ## Highlights
 
 - **Agent loop with native tool calling** (parallel calls, reasoning kept out of history): read/write/edit,
@@ -61,9 +63,8 @@ Point Aria at your server with `ARIA_BASE_URL` (default `http://localhost:5005/v
 ## Model server
 
 Start text-generation-webui with `--api --api-port 5005 --listen` (or any OpenAI-compatible server).
-Verified with
-Qwen3-VL-30B-A3B-Thinking: native `tool_calls` (including parallel calls), streaming, and reasoning
-returned separately in `reasoning_content` (kept out of the conversation history).
+Verified with Qwen3-VL-30B-A3B-Thinking: native `tool_calls` (including parallel calls), streaming, and
+reasoning returned separately in `reasoning_content` (kept out of the conversation history).
 
 Switch models from inside Aria with `/model` (picker) or `/model <name>` (e.g. `/model coder`). This uses
 the server's `/v1/internal/model/load` API, so no restart is needed (~15–20 s). It loads with
@@ -93,10 +94,6 @@ Measured on the 5090 with Qwen3.8-27B + vision (2026-11-24):
 | 128k, q8_0 | 30.0 GB | ~15 tok/s |
 
 Above 96k, llama.cpp moves layers to the CPU and speed collapses. Recall was verified at 84k tokens.
-
-Benchmarks on the RTX 5090 (2026-11-18): 6 tasks with hidden tests, 2 rounds per model. Qwen3.8-27B-Q6_K
-passed 12/12 with 1 failed tool call. Qwen3-Coder passed 8/12, GLM-4.7-Flash 7/12, and
-Qwen3-VL-Thinking 5/12 (and took ~12× longer). Qwen3.8-27B-Q6_K is the recommended model. It uses native `tool_calls` and fits 64k context in about 29.4 of 32.6 GB VRAM.
 
 ## Storage (`~/.aria`)
 
@@ -204,3 +201,7 @@ Protected paths and denied commands below stay blocked in every mode.
 npm test        # unit tests (offline)
 npm run smoke   # live end-to-end agent run against your model server
 ```
+
+## License
+
+MIT
