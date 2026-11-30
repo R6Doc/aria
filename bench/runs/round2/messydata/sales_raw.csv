@@ -1,0 +1,221 @@
+id,date,city,amount,channel
+1001,"Mar 4, 2026",medellin,,store
+1002,2026-01-23,envigado,,web
+1003,"Feb 14, 2026",envigado,"762,111",web
+1004,01/03/2026, ENVIGADO,437396,web
+1005,"Feb 10, 2026", ENVIGADO,"789.637,33",store
+1006,2026-02-12,envigado,"944,605.33",web
+1007,2026-03-16,envigado,"40,694.84",whatsapp
+1008,"Feb 1, 2026",BOGOTA,"808,952",store
+1009,26/04/2026,Medellin ,899.576,store
+1010,"April 16, 2026",Bogotá,"479,875.38",whatsapp
+1011,26/01/2026,Envigado,,store
+1012,"January 28, 2026",medellin,18501,web
+1013,"January 6, 2026",CALI,168379,store
+1014,10/01/2026, MEDELLÍN,"461.826,46",store
+1015,"Apr 27, 2026",bogota,22.829,whatsapp
+1016,21/02/2026, ENVIGADO,"933.881,51",store
+1017,2026-01-24,envigado,314.111,web
+1018,2026-04-19,bogota,"265,616",store
+1019,"Apr 7, 2026",medellin,$ 364.783 COP,web
+1020,2026-01-11,Envigado,"$540,991.08",store
+1021,"Mar 14, 2026",BOGOTA,"224,377",store
+1022,03/01/2026, MEDELLÍN,140478,whatsapp
+1023,04/03/2026,CALI,"316,666.01",web
+1024,"Feb 27, 2026",Envigado,"132,090",whatsapp
+1025,"Mar 10, 2026",cali ,592.865,web
+1022,03/01/2026, MEDELLÍN,140478,whatsapp
+1014,10/01/2026, MEDELLÍN,"461.826,46",store
+1026,08/02/2026,Medellín,"$ 788.580,06 COP",web
+1027,"April 13, 2026",Medellin ,729702.19,web
+1028,"Jan 26, 2026",Medellin ,N/A,store
+1029,"January 9, 2026",envigado,"$830,206.35",whatsapp
+1030,2026-01-27,CALI,"121,010.52",whatsapp
+1031,11/01/2026,cali ,"426.114,71",whatsapp
+1032,2026-02-08, MEDELLÍN,"328,168.19",web
+1001,"Mar 4, 2026",medellin,,store
+1033,"April 16, 2026",Cali,"905,553",whatsapp
+1034,10/03/2026,bogota,"$953,038.54",whatsapp
+1021,"Mar 14, 2026",BOGOTA,"224,377",store
+1035,2026-02-10,bogota,454653,web
+1036,2026-03-18,envigado,723171.78,web
+1014,10/01/2026, MEDELLÍN,"461.826,46",store
+1037,23/01/2026,medellin,373185,store
+1038,"Feb 16, 2026",medellin,"$239,341.30",store
+1039,11/04/2026,Bogotá,"821.455,16",whatsapp
+1040,10/03/2026, Bogotá ,"403,070.94",web
+1041,2026-02-05,envigado,$ 263.768 COP,whatsapp
+1042,"January 17, 2026",Bogotá,"$95,793.00",whatsapp
+1043,"Apr 28, 2026",Medellin ,"$324,451.69",store
+1044,2026-02-04, ENVIGADO,807217.81,store
+1045,2026-02-17,medellin,461086,web
+1046,10/03/2026,BOGOTA,"$ 337.728,42 COP",store
+1047,2026-02-10, ENVIGADO,850.935,whatsapp
+1048,"Jan 17, 2026",BOGOTA,,store
+1049,"Mar 10, 2026",Envigado,"$ 537.069,29 COP",store
+1018,2026-04-19,bogota,"265,616",store
+1050,"April 20, 2026",bogota,"$ 694.788,17 COP",whatsapp
+1051,2026-04-19,Medellin ,"$544,920.12",whatsapp
+1052,"April 24, 2026",medellin,,whatsapp
+1053,05/03/2026,envigado,"349,094.82",web
+1054,2026-01-12,Envigado,"882,600.47",whatsapp
+1055,20/03/2026,Barranquilla,320189,web
+1056,17/04/2026,cali ,"585,739",store
+1057,06/04/2026,envigado,"349,324.31",whatsapp
+1058,14/03/2026,Envigado,"$334,432.39",whatsapp
+1059,15/03/2026, Bogotá ,553172,store
+1060,"March 3, 2026", Bogotá ,N/A,web
+1061,"February 22, 2026", MEDELLÍN,"664.653,57",whatsapp
+1062,16/02/2026,Envigado,472664,store
+1063,11/03/2026,Envigado,521.442,web
+1064,"Apr 28, 2026",Cali,,web
+1065,"April 9, 2026",Medellín,N/A,whatsapp
+1066,25/03/2026,Medellín,$ 124.141 COP,whatsapp
+1067,"April 13, 2026",bogota,"$847,998.45",web
+1068,"March 14, 2026", Bogotá ,"635,758",web
+1069,"March 24, 2026",medellin,N/A,web
+1070,"January 2, 2026",Envigado,123430.83,web
+1017,2026-01-24,envigado,314.111,web
+1071,"January 24, 2026",envigado,,store
+1072,2026-03-24,CALI,350368.78,web
+1073,2026-03-11,bogota,"$ 525.915,08 COP",whatsapp
+1074,"Mar 24, 2026", MEDELLÍN,"269.400,82",store
+1075,"Mar 27, 2026", MEDELLÍN,874914.50,store
+1076,"January 5, 2026",Medellín,"$ 976.502,13 COP",store
+1077,2026-01-19, ENVIGADO,$ 841.294 COP,whatsapp
+1078,"Mar 12, 2026",BOGOTA,"$ 864.692,27 COP",whatsapp
+1079,05/01/2026,Bogotá,"$263,275.00",store
+1080,2026-03-23,Medellín,"275.266,87",web
+1081,19/01/2026,Envigado,"654,201.37",store
+1082,"Apr 22, 2026", ENVIGADO,385.995,store
+1063,11/03/2026,Envigado,521.442,web
+1083,2026-01-13,envigado,"$ 685.602,19 COP",web
+1084,"January 27, 2026",Medellin ,"688,855.05",whatsapp
+1085,10/04/2026,CALI,"$680,567.64",store
+1086,2026-03-14,Medellín,422.673,store
+1087,2026-04-25,cali ,522380.60,web
+1023,04/03/2026,CALI,"316,666.01",web
+1088,"February 19, 2026",CALI,386399.36,whatsapp
+1089,"Apr 7, 2026",Cali,"660.514,42",web
+1090,"Jan 9, 2026",medellin,164.276,web
+1091,2026-02-18,Medellin ,443.372,store
+1092,2026-02-22,Medellin ,118028.13,whatsapp
+1093,04/04/2026, MEDELLÍN,$ 157.377 COP,whatsapp
+1094,"April 21, 2026",cali ,939.480,web
+1095,"March 2, 2026",Cali,"$840,467.29",whatsapp
+1096,2026-02-05, ENVIGADO,"263,141.43",whatsapp
+1097,23/04/2026,cali ,359438.17,whatsapp
+1098,18/04/2026,bogota,79064.08,whatsapp
+1099,2026-02-23,bogota,269.927,web
+1100,11/04/2026,Cali,"$27,912.80",store
+1101,2026-03-20,Cali,696824.74,store
+1102,"January 12, 2026",BOGOTA,"$82,133.00",store
+1103,2026-02-13, MEDELLÍN,391130,web
+1104,"March 26, 2026",Medellin ,830.408,whatsapp
+1105,18/04/2026, ENVIGADO,529510.11,whatsapp
+1106,2026-02-08, MEDELLÍN,"584,326.71",store
+1107,"April 23, 2026",Bogotá,"109,793",store
+1108,"February 22, 2026", MEDELLÍN,291270.47,web
+1109,"April 4, 2026", ENVIGADO,"195,808.38",web
+1096,2026-02-05, ENVIGADO,"263,141.43",whatsapp
+1110,"January 15, 2026",envigado,"$ 580.758,70 COP",store
+1055,20/03/2026,Barranquilla,320189,web
+1111,"January 27, 2026", MEDELLÍN,"117,523",whatsapp
+1112,2026-02-04,Bogotá,590673,store
+1113,"April 14, 2026",Medellin ,"$482,498.34",whatsapp
+1114,"January 17, 2026",CALI,,whatsapp
+1115,13/02/2026,envigado,752400,whatsapp
+1116,"Mar 16, 2026",envigado,$ 684.072 COP,whatsapp
+1117,2026-02-05,Cali,"505.820,68",web
+1118,2026-02-05,cali ,"$ 142.915,27 COP",whatsapp
+1119,01/04/2026,bogota,335838.82,whatsapp
+1120,"Feb 13, 2026",bogota,614.786,whatsapp
+1121,sometime in March,Medellin ,818.340,whatsapp
+1122,"Feb 25, 2026", MEDELLÍN,"$ 28.985,83 COP",web
+1123,"Apr 17, 2026",CALI,$ 843.053 COP,web
+1124,"March 19, 2026",BOGOTA,"$294,064.00",store
+1125,01/04/2026,Cali,"175.834,40",whatsapp
+1126,"Feb 19, 2026", ENVIGADO,"$744,451.12",web
+1015,"Apr 27, 2026",bogota,22.829,whatsapp
+1095,"March 2, 2026",Cali,"$840,467.29",whatsapp
+1127,22/02/2026, Bogotá ,"$565,660.00",store
+1128,"March 24, 2026", ENVIGADO,"$880,332.00",store
+1129,2026-02-23,CALI,30396.19,store
+1074,"Mar 24, 2026", MEDELLÍN,"269.400,82",store
+1130,04/01/2026, Bogotá ,896.470,whatsapp
+1131,24/03/2026, Bogotá ,$ 4.808 COP,whatsapp
+1132,"Feb 28, 2026",BOGOTA,"$ 368.340,42 COP",web
+1133,15/01/2026, Bogotá ,"61,191.84",store
+1134,27/04/2026,Medellin ,"464,234",store
+1135,02/03/2026, MEDELLÍN,$ 481.729 COP,web
+1131,24/03/2026, Bogotá ,$ 4.808 COP,whatsapp
+1136,2026-03-13, ENVIGADO,"$ 473.703,47 COP",web
+1137,2026-02-20,CALI,746910.24,store
+1138,2026-01-02, MEDELLÍN,602689,store
+1087,2026-04-25,cali ,522380.60,web
+1139,2026-01-28,Envigado,599892.11,store
+1140,"January 13, 2026",BOGOTA,683686.06,whatsapp
+1141,2026-03-25,Bogotá,"$739,717.33",store
+1142,2026-02-07,CALI,"372,956.78",store
+1143,18/01/2026,Bogotá,"$ 456.891,16 COP",store
+1074,"Mar 24, 2026", MEDELLÍN,"269.400,82",store
+1144,23/01/2026,bogota,"$943,292.24",web
+1145,"Mar 15, 2026", MEDELLÍN,"75,213.90",whatsapp
+1146,2026-01-16,Medellín,"$221,639.86",web
+1147,"February 15, 2026",Barranquilla,"$ 327.176,54 COP",whatsapp
+1148,"March 19, 2026",Bogotá,"$ 824.644,79 COP",web
+1149,11/03/2026, ENVIGADO,"869,290.98",store
+1150,"April 20, 2026", ENVIGADO,"$ 222.963,99 COP",whatsapp
+1151,26/01/2026,Medellin ,"$615,095.88",whatsapp
+1152,"April 28, 2026",Bogotá,459604,whatsapp
+1153,11/03/2026,Medellín,324824,web
+1154,"February 25, 2026",medellin,"395.987,61",whatsapp
+1155,2026-03-10,Cali,"$ 565.300,41 COP",web
+1156,23/02/2026,BOGOTA,414851,web
+1157,"April 6, 2026",envigado,"709,052",store
+1158,"Jan 19, 2026",Cali,393303.33,web
+1159,2026-03-14,bogota,"$391,841.00",store
+1160,2026-02-01,Medellín,,web
+1161,"January 18, 2026", MEDELLÍN,"222,626",whatsapp
+1162,"Feb 13, 2026",Bogotá,931087,store
+1043,"Apr 28, 2026",Medellin ,"$324,451.69",store
+1163,2026-02-07,Medellín,237934.02,whatsapp
+1164,2026-02-02,Bogotá,"$ 385.175,97 COP",web
+1165,2026-01-07,medellin,57670,whatsapp
+1166,"January 24, 2026",BOGOTA,"$ 262.454,45 COP",whatsapp
+1167,"January 14, 2026",Envigado,"329,155.76",whatsapp
+1103,2026-02-13, MEDELLÍN,391130,web
+1168,"Mar 25, 2026",cali ,498336.51,store
+1169,05/03/2026,medellin,"$226,506.80",store
+1170,"January 27, 2026",BOGOTA,"$642,768.00",store
+1171,18/02/2026, ENVIGADO,371421,web
+1172,"January 24, 2026", MEDELLÍN,"872,706.75",whatsapp
+1173,2026-02-13,medellin,35215,store
+1174,10/02/2026,Medellín,"$732,623.00",web
+1175,"Feb 8, 2026", Bogotá ,"$419,012.58",whatsapp
+1176,07/03/2026,Medellín,"$241,060.00",store
+1085,10/04/2026,CALI,"$680,567.64",store
+1177,"February 3, 2026",bogota,"463,684",whatsapp
+1178,2026-02-11, MEDELLÍN,$ 933.868 COP,whatsapp
+1179,"Mar 20, 2026",cali ,$ 334.185 COP,web
+1180,"January 6, 2026",cali ,953597,store
+1181,2026-03-06,Medellin ,$ 665.487 COP,whatsapp
+1182,"March 20, 2026",Envigado,269335,web
+1183,2026-04-15,Barranquilla,158.338,whatsapp
+1184,"Apr 23, 2026",envigado,344.157,store
+1185,"February 19, 2026",envigado,$ 618.256 COP,web
+1186,15/01/2026,Cali,$ 795.818 COP,web
+1187,2026-04-16, Bogotá ,"$9,784.00",whatsapp
+1188,"January 11, 2026",Envigado,"$275,804.00",whatsapp
+1189,15/04/2026, ENVIGADO,"742,048.40",whatsapp
+1190,"March 22, 2026",Bogotá,$ 163.105 COP,store
+1191,"April 15, 2026",bogota,"716.669,86",web
+1192,"Feb 15, 2026", ENVIGADO,"245,258.94",web
+1193,"April 13, 2026",Envigado,N/A,whatsapp
+1194,2026-04-28, Bogotá ,"593.702,12",whatsapp
+1195,"Mar 17, 2026", ENVIGADO,"$ 221.374,75 COP",whatsapp
+1196,08/02/2026,Bogotá,N/A,store
+1197,"Mar 9, 2026",CALI,"$ 20.008,93 COP",store
+1198,2026-03-28,envigado,"$790,572.00",store
+1199,"March 11, 2026",Medellin ,664393.25,store
+1200,2026-02-08,BOGOTA,"563,622",web

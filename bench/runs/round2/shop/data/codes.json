@@ -1,0 +1,5 @@
+[
+  {"code": "BIENVENIDA", "type": "percent", "value": 10},
+  {"code": "CAFE20", "type": "percent", "value": 20, "categories": ["coffee"], "expires": "2026-12-31"},
+  {"code": "REGALO30K", "type": "fixed", "value": 30000, "minSubtotal": 150000}
+]

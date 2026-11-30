@@ -1,0 +1,11 @@
+import { test } from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+const a = JSON.parse(fs.readFileSync(process.env.TASK_DIR + '/answer.json', 'utf8'));
+const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+test('per diem today (changed Apr 1)', () => assert.equal(Number(a.bogota_per_diem_today), 210000));
+test('Dec 2026 trip (Jan 2027 raise not yet in effect)', () => assert.equal(Number(a.bogota_trip_dec_2026_total), 840000));
+test('Feb 2027 trip (future raise)', () => assert.equal(Number(a.bogota_trip_feb_2027_total), 920000));
+test('approver after two handovers', () => assert.equal(norm(a.approver_7M_purchase), 'daniela ortiz'));
+test('roaster (not the cheapest)', () => assert.equal(norm(a.coffee_roaster), 'tostadores del sur'));
+test('renegotiated price', () => assert.equal(Number(a.coffee_price_per_kg), 38900));
+test('standup (rejected 8:00, accepted 9:15)', () => assert.equal(String(a.standup_time).padStart(5, '0'), '09:15'));
+test('vacation after amendment', () => assert.equal(Number(a.vacation_days_ana), 17));

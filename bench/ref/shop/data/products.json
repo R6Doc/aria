@@ -1,0 +1,7 @@
+[
+  {"sku": "CAF-01", "name": "Café Origen Huila 500g", "category": "coffee", "price": 48000},
+  {"sku": "CAF-02", "name": "Café Geisha 250g", "category": "coffee", "price": 95000},
+  {"sku": "TAZ-01", "name": "Taza cerámica", "category": "merch", "price": 35000},
+  {"sku": "PRE-01", "name": "Prensa francesa", "category": "equipment", "price": 129000},
+  {"sku": "MOL-01", "name": "Molino manual", "category": "equipment", "price": 210000}
+]

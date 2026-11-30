@@ -1,0 +1,7 @@
+[
+  {"id": 1041, "date": "2026-11-02", "customer": "Ana Pérez", "city": "Medellín", "items": 3, "total": 245000},
+  {"id": 1042, "date": "2026-11-03", "customer": "Restaurante \"El Patio\"", "city": "Envigado", "items": 12, "total": 1380000},
+  {"id": 1043, "date": "2026-11-05", "customer": "Gómez, Carlos", "city": "Bogotá", "items": 1, "total": 89000},
+  {"id": 1044, "date": "2026-11-09", "customer": "Café Luna S.A.S.", "city": "Medellín", "items": 7, "total": 612500},
+  {"id": 1045, "date": "2026-11-12", "customer": "Laura Ríos", "city": "Cali", "items": 2, "total": 158000}
+]

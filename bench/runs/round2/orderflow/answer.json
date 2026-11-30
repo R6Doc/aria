@@ -1,0 +1,35 @@
+{
+  "order1": {
+    "discount": 20000,
+    "total": 230000,
+    "emails": [
+      "tier-upgrade",
+      "backorder-notice",
+      "order-confirmation"
+    ],
+    "points": 1030,
+    "tier": "silver",
+    "audit": [
+      "order.placed",
+      "loyalty.tier-changed",
+      "order.backordered"
+    ]
+  },
+  "order2": {
+    "discount": 0,
+    "total": 400000,
+    "emails": [
+      "order-confirmation"
+    ],
+    "points": 1630,
+    "tier": "silver",
+    "audit": [
+      "order.placed"
+    ]
+  },
+  "stockAfter": {
+    "CAF": 48,
+    "PRE": 9,
+    "MUG": 0
+  }
+}
